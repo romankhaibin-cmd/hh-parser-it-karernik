@@ -103,3 +103,4 @@ def handler(event, context):
         'body': '404 - Страница не найдена. Используйте / или /api'
     }
 
+"Fix function crash"
