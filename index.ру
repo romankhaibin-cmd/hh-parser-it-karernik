@@ -1,9 +1,4 @@
-def handler(event, context):
-    return {
-        'statusCode': 200,
-        'body': 'Hello World!',
-    }
-    import requests
+import requests
 from bs4 import BeautifulSoup
 import json
 
@@ -226,10 +221,38 @@ def parse_hh_vacancies(direction, city, salary):
         return f"Ошибка: {str(e)}"
 
 def handler(event, context):
-    body = json.loads(event['body'])
-    direction = body.get('direction')
-    city = body.get('city')
-    salary = body.get('salary')
+    # Обработка GET запросов с параметрами в query string
+    if 'queryStringParameters' in event and event['queryStringParameters']:
+        params = event['queryStringParameters']
+        direction = params.get('direction')
+        city = params.get('city')
+        salary = params.get('salary')
+    # Обработка POST запросов с JSON в теле
+    elif 'body' in event and event['body']:
+        try:
+            body = json.loads(event['body'])
+            direction = body.get('direction')
+            city = body.get('city')
+            salary = body.get('salary')
+        except:
+            return {
+                'statusCode': 400,
+                'headers': {'Content-Type': 'application/json'},
+                'body': json.dumps({'error': 'Invalid JSON'})
+            }
+    else:
+        return {
+            'statusCode': 400,
+            'headers': {'Content-Type': 'application/json'},
+            'body': json.dumps({'error': 'No parameters provided'})
+        }
+    
+    if not direction or not city:
+        return {
+            'statusCode': 400,
+            'headers': {'Content-Type': 'application/json'},
+            'body': json.dumps({'error': 'Direction and city are required'})
+        }
     
     result = parse_hh_vacancies(direction, city, salary)
     
