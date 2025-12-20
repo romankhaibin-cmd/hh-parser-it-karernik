@@ -2,16 +2,17 @@
   "version": 2,
   "builds": [
     {
-      "src": "simple.py",
+      "src": "api.py",
       "use": "@vercel/python"
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "simple.py"
+      "dest": "api.py"
     }
   ]
 }
+
 
 
