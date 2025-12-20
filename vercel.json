@@ -1,7 +1,7 @@
 {
   "functions": {
-    "api/index.py": {
-      "runtime": "python3.12"
+    "api/**/*.py": {
+      "runtime": "python@3.12"
     }
   },
   "rewrites": [
@@ -11,6 +11,3 @@
     }
   ]
 }
-
-
-
