@@ -1,9 +1,8 @@
-# vercel-python @ 3.12
-def handler(request):
-    return {
-        'statusCode': 200,
-        'headers': {
-            'Content-Type': 'text/plain; charset=utf-8'
-        },
-        'body': '✅ HH Parser API работает!'
-    }
+from http.server import BaseHTTPRequestHandler
+
+class Handler(BaseHTTPRequestHandler):
+    def do_GET(self):
+        self.send_response(200)
+        self.send_header('Content-type', 'text/plain; charset=utf-8')
+        self.end_headers()
+        self.wfile.write('✅ HH Parser API работает!'.encode('utf-8'))
