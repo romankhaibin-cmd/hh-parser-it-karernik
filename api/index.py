@@ -1,3 +1,4 @@
+# runtime: python3.12
 from http.server import BaseHTTPRequestHandler
 
 class Handler(BaseHTTPRequestHandler):
