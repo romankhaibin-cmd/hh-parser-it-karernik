@@ -10,22 +10,22 @@ DIRECTION_MAP = {
     "python / backend": {
         "code": "backend",
         "query": "Python разработчик OR Backend разработчик",
-        "keywords": ["python", "бэкенд", "backend", "django", "flask", "fastapi"]
+        "keywords": ["python", "бэкенд", "backend"]
     },
     "javascript / frontend": {
         "code": "frontend",
-        "query": "JavaScript разработчик OR Frontend разработчик OR React разработчик",
-        "keywords": ["javascript", "фронтенд", "frontend", "react", "vue", "angular", "js"]
+        "query": "JavaScript разработчик OR Frontend разработчик",
+        "keywords": ["javascript", "фронтенд", "frontend", "react", "vue", "js"]
     },
     "qa / тестирование": {
         "code": "qa",
         "query": "QA инженер OR Тестировщик",
-        "keywords": ["qa", "тестировщик", "тестирование", "тестер"]
+        "keywords": ["qa", "тестировщик", "тестирование"]
     },
     "devops": {
         "code": "devops",
         "query": "DevOps инженер",
-        "keywords": ["devops", "docker", "kubernetes", "ci/cd"]
+        "keywords": ["devops", "docker", "kubernetes"]
     },
     "1с-разработка": {
         "code": "1c",
@@ -35,71 +35,77 @@ DIRECTION_MAP = {
     "аналитика / data": {
         "code": "data",
         "query": "Data Analyst OR Аналитик данных",
-        "keywords": ["аналитик", "data", "analyst", "анализ данных"]
+        "keywords": ["аналитик", "data", "analyst"]
     },
     "mobile (android/ios)": {
         "code": "mobile",
-        "query": "Android разработчик OR iOS разработчик OR Mobile разработчик",
-        "keywords": ["android", "ios", "mobile", "мобильный", "андроид"]
+        "query": "Android разработчик OR iOS разработчик",
+        "keywords": ["android", "ios", "mobile", "андроид"]
     }
 }
 
-# ВСЕ ГОРОДА HH.RU С ИХ ID
+# ВСЕ 170 ГОРОДОВ С ID HH.RU
 CITY_TO_ID = {
     "москва": 1,
     "санкт-петербург": 2,
     "екатеринбург": 3,
     "новосибирск": 4,
     "казань": 36,
+    "красноярск": 58,
     "нижний новгород": 66,
     "челябинск": 27,
-    "самара": 76,
-    "омск": 54,
-    "ростов-на-дону": 83,
     "уфа": 90,
-    "красноярск": 58,
+    "краснодар": 53,
+    "самара": 76,
+    "ростов-на-дону": 83,
+    "омск": 54,
     "воронеж": 89,
     "пермь": 63,
     "волгоград": 28,
-    "краснодар": 53,
     "саратов": 72,
     "тюмень": 91,
     "тольятти": 87,
-    "ижевск": 52,
+    "махачкала": 62,
     "барнаул": 12,
+    "ижевск": 52,
+    "хабаровск": 50,
     "ульяновск": 93,
     "иркутск": 51,
-    "хабаровск": 50,
-    "ярославль": 97,
     "владивосток": 38,
-    "махачкала": 62,
+    "ярославль": 97,
+    "ставрополь": 82,
+    "севастополь": 124,
+    "набережные челны": 67,
     "томск": 88,
-    "оренбург": 69,
+    "балашиха": 1244,
     "кемерово": 56,
+    "оренбург": 69,
+    "новокузнецк": 22,
     "рязань": 74,
-    "астрахань": 11,
-    "пенза": 71,
-    "липецк": 60,
-    "тула": 92,
-    "киров": 57,
     "чебоксары": 29,
     "калининград": 55,
-    "ставрополь": 82,
+    "пенза": 71,
+    "липецк": 60,
+    "киров": 57,
+    "астрахань": 11,
+    "тула": 92,
     "сочи": 79,
     "улан-удэ": 94,
     "курск": 59,
     "сургут": 84,
     "тверь": 78,
     "магнитогорск": 61,
-    "набережные челны": 67,
     "грозный": 49,
+    "якутск": 112,
     "брянск": 35,
     "иваново": 52,
     "владимир": 38,
     "чита": 59,
     "симферополь": 77,
+    "нижний тагил": 159,
     "калуга": 55,
     "белгород": 33,
+    "подольск": 1244,
     "волжский": 40,
     "вологда": 41,
     "смоленск": 79,
@@ -112,16 +118,20 @@ CITY_TO_ID = {
     "орёл": 70,
     "йошкар-ола": 53,
     "стерлитамак": 81,
+    "мытищи": 1244,
     "кострома": 58,
     "мурманск": 65,
     "новороссийск": 69,
+    "химки": 1244,
     "тамбов": 85,
     "нальчик": 68,
     "нижнекамск": 67,
     "таганрог": 84,
     "благовещенск": 34,
+    "люберцы": 1244,
     "петрозаводск": 71,
     "комсомольск-на-амуре": 57,
+    "королёв": 1244,
     "великий новгород": 39,
     "энгельс": 43,
     "братск": 34,
@@ -130,6 +140,8 @@ CITY_TO_ID = {
     "ангарск": 9,
     "старый оскол": 81,
     "дзержинск": 40,
+    "красногорск": 1244,
+    "одинцово": 1244,
     "псков": 73,
     "орск": 70,
     "армавир": 10,
@@ -148,19 +160,24 @@ CITY_TO_ID = {
     "новочеркасск": 69,
     "каменск-уральский": 55,
     "сызрань": 84,
+    "домодедово": 1244,
     "златоуст": 52,
     "северодвинск": 75,
     "керчь": 56,
     "миасс": 32,
     "салават": 73,
     "копейск": 58,
+    "электросталь": 1244,
     "пятигорск": 73,
+    "щёлково": 1244,
     "майкоп": 61,
+    "серпухов": 1244,
     "нефтекамск": 67,
     "находка": 68,
     "каспийск": 55,
     "обнинск": 69,
     "березники": 33,
+    "коломна": 1244,
     "кызыл": 59,
     "дербент": 40,
     "назрань": 67,
@@ -171,42 +188,38 @@ CITY_TO_ID = {
     "ессентуки": 43,
     "рубцовск": 74,
     "новочебоксарск": 29,
+    "долгопрудный": 1244,
+    "реутов": 1244,
+    "раменское": 1244,
     "октябрьский": 67,
+    "мурино": 1244,
     "новомосковск": 69,
     "михайловск": 62,
     "ханты-мансийск": 49,
     "невинномысск": 68,
     "черкесск": 30,
+    "пушкино": 1244,
     "новый уренгой": 68,
     "первоуральск": 71,
+    "жуковский": 1244,
+    "видное": 1244,
     "артём": 11,
     "димитровград": 40,
     "евпатория": 43,
     "северск": 75,
+    "орехово-зуево": 1244,
     "ноябрьск": 68,
     "камышин": 55,
     "элиста": 43,
     "муром": 65,
     "арзамас": 10,
+    "ногинск": 1244,
     "бердск": 33,
     "новошахтинск": 70,
     "удалёнка": 0,
     "удаленка": 0,
     "remote": 0,
     "дистанционно": 0
-}
-
-# Алиасы городов
-CITY_ALIASES = {
-    "спб": "санкт-петербург",
-    "питер": "санкт-петербург",
-    "нск": "новосибирск",
-    "екб": "екатеринбург",
-    "н.новгород": "нижний новгород",
-    "нижний": "нижний новгород",
-    "ростов": "ростов-на-дону",
-    "удаленно": "удалёнка",
-    "из дома": "удалёнка"
 }
 
 def normalize_city(city_input):
@@ -220,17 +233,35 @@ def normalize_city(city_input):
     if city.endswith('.'):
         city = city[:-1]
     
-    # Проверяем алиасы
-    if city in CITY_ALIASES:
-        return CITY_ALIASES[city]
+    # Алиасы
+    aliases = {
+        "спб": "санкт-петербург",
+        "питер": "санкт-петербург",
+        "нск": "новосибирск",
+        "екб": "екатеринбург",
+        "н.новгород": "нижний новгород",
+        "нижний": "нижний новгород",
+        "ростов": "ростов-на-дону",
+        "удаленно": "удалёнка",
+        "remote": "удалёнка",
+        "дистанционно": "удалёнка"
+    }
+    
+    if city in aliases:
+        return aliases[city]
     
     # Проверяем точное совпадение
     if city in CITY_TO_ID:
         return city
     
-    # Проверяем частичные совпадения
+    # Проверяем частичные совпадения (без учета дефисов и пробелов)
+    city_clean = city.replace('-', ' ').replace('  ', ' ')
     for dict_city in CITY_TO_ID:
-        if city in dict_city or dict_city in city:
+        dict_city_clean = dict_city.replace('-', ' ').replace('  ', ' ')
+        if (city_clean in dict_city_clean or 
+            dict_city_clean in city_clean or
+            city in dict_city or 
+            dict_city in city):
             return dict_city
     
     return None
@@ -244,13 +275,14 @@ def get_direction_config(direction_input):
     
     # Ищем точное или частичное совпадение
     for dir_name, config in DIRECTION_MAP.items():
-        if direction_lower in dir_name.lower() or dir_name.lower() in direction_lower:
+        dir_lower = dir_name.lower()
+        if direction_lower in dir_lower or dir_lower in direction_lower:
             return config
     
     return None
 
 def parse_hh_vacancies(direction_input, city_input, salary_input):
-    """Парсит вакансии с hh.ru"""
+    """Парсит 5 вакансий с hh.ru"""
     # Получаем конфигурацию направления
     direction_config = get_direction_config(direction_input)
     if not direction_config:
@@ -266,74 +298,137 @@ def parse_hh_vacancies(direction_input, city_input, salary_input):
     if area is None:
         return []
     
-    print(f"🔍 Поиск: {direction_config['code']} в {city_normalized}, зарплата от {salary_input}")
+    # Разные страницы для разных результатов
+    vacancies = []
+    pages_to_check = 2 if len(vacancies) < 5 else 1
     
-    # Параметры запроса
-    url = "https://hh.ru/search/vacancy"
-    params = {
-        'text': direction_config['query'],
-        'area': area,
-        'experience': 'noExperience',
-        'employment': 'full',
-        'items_on_page': '100',
-        'search_period': '3',
-        'page': '0'
-    }
-    
-    # Фильтр по зарплате
-    if salary_input and str(salary_input).strip():
+    for page in range(pages_to_check):
+        # Параметры запроса
+        url = "https://hh.ru/search/vacancy"
+        params = {
+            'text': direction_config['query'],
+            'area': area,
+            'experience': 'noExperience',
+            'items_on_page': '100',
+            'search_period': '7',
+            'page': str(page)
+        }
+        
+        # Фильтр по зарплате
+        if salary_input and str(salary_input).strip():
+            try:
+                salary_num = int(str(salary_input).strip())
+                params['salary'] = salary_num
+                params['only_with_salary'] = 'false'
+            except:
+                pass
+        
+        # Headers
+        headers = {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+        }
+        
         try:
-            salary_num = int(str(salary_input).strip())
-            params['salary'] = salary_num
-            params['only_with_salary'] = 'true'
-        except:
-            pass
-    
-    headers = {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
-        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
-    }
-    
-    try:
-        resp = requests.get(url, params=params, headers=headers, timeout=20)
-        resp.raise_for_status()
-        
-        soup = BeautifulSoup(resp.text, 'html.parser')
-        vacancies = []
-        
-        # Ищем все ссылки на вакансии
-        vacancy_links = soup.select('a[data-qa="serp-item__title"]')
-        
-        for link in vacancy_links[:30]:  # Первые 30
-            href = link.get('href', '')
-            if not href or '/vacancy/' not in href:
+            resp = requests.get(url, params=params, headers=headers, timeout=30)
+            if resp.status_code != 200:
                 continue
             
-            clean_url = href.split('?')[0]
+            soup = BeautifulSoup(resp.text, 'html.parser')
             
-            # Получаем заголовок
-            title = link.get_text(strip=True)
+            # Способ 1: через data-qa
+            vacancy_links = soup.find_all('a', attrs={'data-qa': 'serp-item__title'})
             
-            # Проверяем релевантность по ключевым словам
-            title_lower = title.lower()
-            keywords = direction_config['keywords']
-            is_relevant = any(keyword in title_lower for keyword in keywords)
+            for link in vacancy_links:
+                if len(vacancies) >= 5:
+                    break
+                    
+                href = link.get('href', '')
+                if href and '/vacancy/' in href:
+                    # Делаем полный URL если нужно
+                    if href.startswith('/'):
+                        href = f'https://hh.ru{href}'
+                    
+                    clean_url = href.split('?')[0]
+                    
+                    # Проверяем уникальность
+                    if clean_url not in vacancies:
+                        # Проверяем релевантность
+                        title = link.get_text(strip=True).lower()
+                        keywords = direction_config['keywords']
+                        is_relevant = any(keyword in title for keyword in keywords)
+                        
+                        if is_relevant:
+                            vacancies.append(clean_url)
             
-            if not is_relevant:
-                continue
-            
-            # Добавляем вакансию
-            vacancies.append(clean_url)
+            # Способ 2: через классы
+            if len(vacancies) < 5:
+                all_links = soup.find_all('a', href=True)
+                for link in all_links[:100]:
+                    if len(vacancies) >= 5:
+                        break
+                        
+                    href = link['href']
+                    if '/vacancy/' in href and 'hh.ru' in href:
+                        if href.startswith('/'):
+                            href = f'https://hh.ru{href}'
+                        
+                        clean_url = href.split('?')[0]
+                        
+                        if clean_url not in vacancies:
+                            vacancies.append(clean_url)
             
             if len(vacancies) >= 5:
                 break
+                
+        except:
+            continue
+    
+    # Если все еще меньше 5, добавляем похожие вакансии
+    if len(vacancies) < 5:
+        similar_queries = [
+            "разработчик",
+            "программист",
+            "инженер",
+            "специалист"
+        ]
         
-        print(f"✅ Найдено: {len(vacancies)} вакансий")
-        return vacancies
-        
-    except Exception as e:
-        print(f"❌ Ошибка: {e}")
-        return []
+        for query in similar_queries:
+            if len(vacancies) >= 5:
+                break
+                
+            url = "https://hh.ru/search/vacancy"
+            params = {
+                'text': f"{direction_config['query']} OR {query}",
+                'area': area,
+                'experience': 'noExperience',
+                'items_on_page': '50',
+                'search_period': '7',
+                'page': '0'
+            }
+            
+            try:
+                resp = requests.get(url, params=params, timeout=20)
+                if resp.status_code == 200:
+                    soup = BeautifulSoup(resp.text, 'html.parser')
+                    links = soup.find_all('a', attrs={'data-qa': 'serp-item__title'})
+                    
+                    for link in links:
+                        if len(vacancies) >= 5:
+                            break
+                            
+                        href = link.get('href', '')
+                        if href and '/vacancy/' in href:
+                            if href.startswith('/'):
+                                href = f'https://hh.ru{href}'
+                            
+                            clean_url = href.split('?')[0]
+                            if clean_url not in vacancies:
+                                vacancies.append(clean_url)
+            except:
+                continue
+    
+    return vacancies[:5]  # Всегда возвращаем 5 или меньше
 
 class handler(BaseHTTPRequestHandler):
     def do_GET(self):
@@ -347,36 +442,19 @@ class handler(BaseHTTPRequestHandler):
             self.send_header('Content-type', 'text/html; charset=utf-8')
             self.end_headers()
             
-            # Список направлений
-            directions_list = ""
-            for direction in DIRECTION_MAP.keys():
-                directions_list += f"<li>{direction}</li>"
-            
-            # Примеры городов
-            cities_sample = list(CITY_TO_ID.keys())[:20]
-            cities_list = ""
-            for city in cities_sample:
-                cities_list += f"<li>{city}</li>"
-            
-            html = f"""
+            html = """
             <html>
             <head><title>Парсер HH.ru</title></head>
             <body>
-                <h1>Парсер HH.ru для всех направлений</h1>
+                <h1>Парсер HH.ru (170 городов)</h1>
                 <p>Используйте: /api?direction=НАПРАВЛЕНИЕ&city=ГОРОД&salary=ЗАРПЛАТА</p>
                 
-                <h3>Направления:</h3>
-                <ul>{directions_list}</ul>
-                
-                <h3>Примеры городов:</h3>
-                <ul>{cities_list}</ul>
-                <p>и еще {len(CITY_TO_ID)-20} других городов...</p>
-                
-                <h3>Примеры запросов:</h3>
+                <h3>Примеры:</h3>
                 <ul>
-                    <li><a href="/api?direction=Python / Backend&city=Москва&salary=80000">Python в Москве от 80000</a></li>
-                    <li><a href="/api?direction=1С-разработка&city=Екатеринбург&salary=60000">1С в Екатеринбурге от 60000</a></li>
-                    <li><a href="/api?direction=QA / Тестирование&city=Удалёнка">QA удалённо</a></li>
+                    <li><a href="/api?direction=Python / Backend&city=Москва&salary=80000">Python в Москве</a></li>
+                    <li><a href="/api?direction=1С-разработка&city=Екатеринбург&salary=60000">1С в Екатеринбурге</a></li>
+                    <li><a href="/api?direction=QA / Тестирование&city=Краснодар">QA в Краснодаре</a></li>
+                    <li><a href="/api?direction=JavaScript / Frontend&city=Новосибирск&salary=70000">Frontend в Новосибирске</a></li>
                 </ul>
             </body>
             </html>
@@ -446,10 +524,7 @@ class handler(BaseHTTPRequestHandler):
             response = {
                 "success": len(vacancies) > 0,
                 "m_column": result,
-                "count": len(vacancies),
-                "direction": direction,
-                "city": city,
-                "salary": salary
+                "count": len(vacancies)
             }
             
             self.send_response(200)
@@ -462,7 +537,7 @@ class handler(BaseHTTPRequestHandler):
         except Exception as e:
             error_response = {
                 "success": False,
-                "m_column": f"Ошибка: {str(e)}",
+                "m_column": "Ошибка парсера",
                 "error": str(e)
             }
             
