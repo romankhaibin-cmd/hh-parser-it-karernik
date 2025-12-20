@@ -1,4 +1,4 @@
-# runtime: python3.12
+# runtime: python3.12@0
 from http.server import BaseHTTPRequestHandler
 
 class Handler(BaseHTTPRequestHandler):
